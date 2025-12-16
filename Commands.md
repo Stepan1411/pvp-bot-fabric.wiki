@@ -130,7 +130,7 @@ Use `/pvpbot settings <setting>` to see current value.
 
 Use `/pvpbot settings <setting> <value>` to change a setting.
 
-See [Settings](Settings.md) page for full list of all settings.
+See [Settings](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Settings) page for full list of all settings.
 
 ### Quick Examples
 
