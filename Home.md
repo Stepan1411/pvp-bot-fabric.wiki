@@ -12,7 +12,7 @@ PVP Bot is a Minecraft Fabric mod that adds intelligent combat bots powered by C
 
 ## 🚀 Quick Start
 
-1. Install [Fabric Loader](https://modrinth.com/mod/fabric-api) and [Carpet Mod](https://github.com/gnembon/fabric-carpet)
+1. Install [Fabric Loader](https://fabricmc.net/) and [Carpet Mod](https://github.com/gnembon/fabric-carpet)
 2. Download PVP Bot and put it in your `mods` folder
 3. Start the game and use `/pvpbot spawn BotName` to create your first bot!
 
@@ -22,12 +22,12 @@ PVP Bot is a Minecraft Fabric mod that adds intelligent combat bots powered by C
 
 | Page | Description |
 |------|-------------|
-| [🎮 Commands](Commands.md) | All available commands |
-| [⚔️ Combat System](Combat.md) | How bots fight |
-| [🚶 Navigation](Navigation.md) | Movement and pathfinding |
-| [👥 Factions](Factions.md) | Team system |
-| [🎒 Kits](Kits.md) | Equipment presets |
-| [⚙️ Settings](Settings.md) | All configuration options |
+| [🎮 Commands](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Commands) | All available commands |
+| [⚔️ Combat System](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Combat) | How bots fight |
+| [🚶 Navigation](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Navigation) | Movement and pathfinding |
+| [👥 Factions](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Factions) | Team system |
+| [🎒 Kits](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Kits) | Equipment presets |
+| [⚙️ Settings](https://github.com/Stepan1411/pvp-bot-fabric/wiki/Settings) | All configuration options |
 
 ---
 
